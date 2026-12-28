@@ -1,5 +1,6 @@
 {
   "pledgeClasses": [
+    "Alpha Delta",
     "Alpha Gamma",
     "Alpha Beta",
     "Alpha Alpha",
@@ -843,6 +844,126 @@
       "graduationYear": null,
       "headshot": "arhana-baijal.jpg",
       "linkedin": "https://www.linkedin.com/in/arhana-baijal-330313280/"
+    },
+    {
+      "id": "ritvik-bansal",
+      "name": "Ritvik Bansal",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "ritvik-bansal.jpg",
+      "linkedin": "https://www.linkedin.com/in/ritvikbansal031608/"
+    },
+    {
+      "id": "mesrak-nega",
+      "name": "Mesrak Nega",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "mesrak-nega.jpg",
+      "linkedin": "https://www.linkedin.com/in/mesrak-nega/"
+    },
+    {
+      "id": "laila-elliott-lewis",
+      "name": "Laila Elliott-Lewis",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "laila-elliott-lewis.jpg",
+      "linkedin": "https://www.linkedin.com/in/laila-elliott-lewis-024646215/"
+    },
+    {
+      "id": "akhil-kalla",
+      "name": "Akhil Kalla",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "akhil-kalla.jpg",
+      "linkedin": "https://www.linkedin.com/in/akhilkalla/"
+    },
+    {
+      "id": "emma-zeng",
+      "name": "Emma Zeng",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "emma-zeng.jpg",
+      "linkedin": "https://www.linkedin.com/in/emma-zeng396/"
+    },
+    {
+      "id": "ethan-nguyen",
+      "name": "Ethan Nguyen",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "ethan-nguyen.jpg",
+      "linkedin": "https://www.linkedin.com/in/ethan-nguyen-91702a43b/"
+    },
+    {
+      "id": "sean-kimura",
+      "name": "Sean Kimura",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "sean-kimura.jpg",
+      "linkedin": "https://www.linkedin.com/in/sean-kimura1/"
+    },
+    {
+      "id": "joann-deng",
+      "name": "Joann Deng",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "joann-deng.jpg",
+      "linkedin": "https://www.linkedin.com/in/joanndeng/"
+    },
+    {
+      "id": "anand-binu",
+      "name": "Anand Binu",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "anand-binu.jpg",
+      "linkedin": "https://www.linkedin.com/in/anand-binu/"
+    },
+    {
+      "id": "aavik-nakra",
+      "name": "Aavik Nakra",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "aavik-nakra.jpg",
+      "linkedin": "https://www.linkedin.com/in/aavik-nakra/"
+    },
+    {
+      "id": "paree-raval",
+      "name": "Paree Raval",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "paree-raval.jpg",
+      "linkedin": "https://www.linkedin.com/in/paree-raval-a89328271/"
+    },
+    {
+      "id": "shriya-ganesh",
+      "name": "Shriya Ganesh",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "shriya-ganesh.jpg",
+      "linkedin": "https://www.linkedin.com/in/shriya-ganesh-a65456302/"
     },
     {
       "id": "eshaan-garg",
