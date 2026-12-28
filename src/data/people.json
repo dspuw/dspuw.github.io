@@ -926,6 +926,26 @@
       "linkedin": "https://www.linkedin.com/in/joanndeng/"
     },
     {
+      "id": "alexa-shum",
+      "name": "Alexa Shum",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "alexa-shum.jpg",
+      "linkedin": null
+    },
+    {
+      "id": "adyana-de-guia",
+      "name": "Adyana De Guia",
+      "pledgeClass": "Alpha Delta",
+      "status": "active",
+      "major": null,
+      "graduationYear": null,
+      "headshot": "adyana-de-guia.jpg",
+      "linkedin": null
+    },
+    {
       "id": "anand-binu",
       "name": "Anand Binu",
       "pledgeClass": "Alpha Delta",
