@@ -67,7 +67,7 @@ const contactTitle = contacts.length > 1 ? `${contacts[0]!.title}s` : contacts[0
         <h2 id="schedule-title" class="reveal mt-3 text-[2.5rem] leading-[1.05] sm:text-h2">{page.scheduleHeading}</h2>
       </div>
       <div class="lg:col-span-8">
-        {open && nextEvent && <div class="reveal mb-10"><Countdown client:visible target={nextEvent.start} title={nextEvent.title} /></div>}
+        {open && nextEvent && <div class="reveal mb-10"><Countdown client:visible events={sorted.map(({ start, title }) => ({ start, title }))} /></div>}
         {
           sorted.length === 0 ? (
             <div class="reveal rounded-card bg-bg p-8 sm:p-12">

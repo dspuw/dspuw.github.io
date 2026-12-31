@@ -1,5 +1,5 @@
 {
-  "status": "closed",
+  "status": "open",
   "lastCycle": {
     "term": "Fall",
     "year": 2026
@@ -42,6 +42,52 @@
     "Have a cumulative GPA of 2.5 or above.",
     "Must have attended at least 2 of the 4 recruitment events."
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "info-night",
+      "title": "Info Night",
+      "start": "2027-01-06T19:00:00-08:00",
+      "end": "2027-01-06T20:30:00-08:00",
+      "room": "FNDR 170",
+      "address": null,
+      "description": "Learn more about Delta Sigma Pi, the Sigma Upsilon chapter, and our pillars. Stay for an opportunity to network with active brothers!"
+    },
+    {
+      "id": "professionalism-event",
+      "title": "Professionalism Event",
+      "start": "2027-01-07T19:00:00-08:00",
+      "end": "2027-01-07T20:30:00-08:00",
+      "room": "Shansby Auditorium",
+      "address": null,
+      "description": "Discover the array of professional opportunities and support that can open up as a brother of Delta Sigma Pi - along with opportunities to give back in return."
+    },
+    {
+      "id": "community-service-event",
+      "title": "Community Service Event",
+      "start": "2027-01-11T19:00:00-08:00",
+      "end": "2027-01-11T20:30:00-08:00",
+      "room": "PCAR 390/393",
+      "address": null,
+      "description": null
+    },
+    {
+      "id": "dsp-talks",
+      "title": "DSP Talks",
+      "start": "2027-01-12T19:00:00-08:00",
+      "end": "2027-01-12T20:30:00-08:00",
+      "room": "Peek Forum",
+      "address": null,
+      "description": "One of our favorite events this recruitment cycle! Hear from some of our brothers as they share their amazing passions and stories of Delta Sigma Pi and beyond."
+    },
+    {
+      "id": "applications-due",
+      "title": "Applications Due",
+      "start": "2027-01-13T12:00:00-08:00",
+      "end": null,
+      "room": null,
+      "address": null,
+      "description": "Applications open soon. Follow @dspuw on Instagram for the link."
+    }
+  ],
   "faq": []
 }
